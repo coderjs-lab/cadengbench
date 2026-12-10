@@ -1,0 +1,19 @@
+# Data are downloaded from Hugging Face (scripts/download_data.py)
+/data/
+/outputs/
+# Environments and caches
+.env
+.venv/
+.envs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.venv-p/
+.venv-a/
+.solver/
+/runs/

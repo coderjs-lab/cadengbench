@@ -9,7 +9,7 @@ if "${ROOT}/scripts/resolve_ccx.sh" >/dev/null 2>&1; then
   exit 0
 fi
 
-if command -v micromamba >/dev/null 2>&1; then
+if command -v micromamba >/dev/null 2>&1 && micromamba --version >/dev/null 2>&1; then
   micromamba create -y -p "${ROOT}/.solver" -c conda-forge \
     "calculix=${CALCULIX_VERSION}"
 elif command -v conda >/dev/null 2>&1; then
